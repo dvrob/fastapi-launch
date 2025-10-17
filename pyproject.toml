@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=80.9.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fastapi-launch"
+version = "1.0.0"
+description = "CLI tool to quickly scaffold a FastAPI project"
+authors = [
+    { name="Robert Harris", email="robert.harris@devere-group.com" }
+]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.3.0",
+]
+
+[project.scripts]
+fastapi-launch = "fastapi_starter.cli:cli"
+
+[project.urls]
+Homepage = "https://github.com/dvrob/fastapi-launch"
+Repository = "https://github.com/dvrob/fastapi-launch"
+Issues = "https://github.com/dvrob/fastapi-launch/issues"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.package-data]
+"fastapi_starter" = ["template/**/*"]
+
+[tool.ruff]
+line-length = 160
+indent-width = 4
+target-version = "py313"
+exclude = ["template", ".venv"]
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = ["D1", "W191", "A002", "COM812", "PGH003", "TRY301", "BLE001", "B904", "D203", "D213", "S104", "G004", "PLR2004"]
+fixable = ["ALL"]
+unfixable = []
+dummy-variable-rgx = "^(_+|(_+[a-zA-Z0-9_]*[a-zA-Z0-9]+?))$"
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
+docstring-code-format = false
+docstring-code-line-length = "dynamic"
