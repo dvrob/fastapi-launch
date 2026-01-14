@@ -4,12 +4,12 @@ A CLI tool to quickly scaffold a FastAPI project with authentication, database m
 
 ## Features
 
-- 🚀 **Quick Setup**: Initialize a complete FastAPI project in seconds
-- 🔐 **Authentication**: Built-in JWT authentication system
-- 🗄️ **Database**: Async MySQL/PostgreSQL/SQLite support with Alembic migrations
-- 🛠️ **Modern Tooling**: Pre-configured with Ruff, Pyright, and UV
-- 📚 **Documentation**: Auto-generated API docs with Swagger/OpenAPI
-- 🔒 **Security**: Rate limiting, CORS, and security best practices
+- **Quick Setup**: Initialize a complete FastAPI project in seconds
+- **Authentication**: Built-in JWT authentication system
+- **Database**: Async MySQL/PostgreSQL/SQLite support with Alembic migrations
+- **Modern Tooling**: Pre-configured with Ruff, Pyright and UV
+- **Documentation**: Auto-generated API docs with Swagger/OpenAPI
+- **Security**: Rate limiting, CORS and security best practices
 
 ## Installation
 
